@@ -1,0 +1,6 @@
+{
+  "name": "Manutenção Preditiva ArcelorMittal",
+  "description": "Sistema de gestão e monitoramento industrial em tempo real com simulação de sensores, ordens de serviços preditivas e análises de risco integradas com IA para a ArcelorMittal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
